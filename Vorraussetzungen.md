@@ -3,6 +3,7 @@
 * Windows-PC
 * Liste des Wahlvorstandes
 * Wählerverzeichnis
+* Ein installiertes [FireBIRD 4.x](https://firebirdsql.org/en/firebird-4-0-6/)
 
 Die letzten beiden Listen können zu Testzwecken von [hier](https://github.com/Target42/MitbestimmIT/tree/main/testdaten) genutzt werden
 
