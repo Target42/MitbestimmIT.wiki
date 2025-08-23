@@ -1,4 +1,4 @@
-# Vobedingungen
+# Vorbedingungen
 
 * Windows-PC
 * Liste des Wahlvorstandes
@@ -7,11 +7,15 @@
 
 Die letzten beiden Listen können zu Testzwecken von [hier](https://github.com/Target42/MitbestimmIT/tree/main/testdaten) genutzt werden
 
+## Mailserver
+
+Sofern möglich sollte Zugang zu einem Mailserver insofern möglich sein, das es dem Server möglich ist, Mails zu verschicken. Dazu wird Zugang zum SMTP benötigt. Im Rahmen des Setups werden die Informationen abgefragt.
+
 # Testbetrieb
 
 * Ein einfacher Windows PC/Laptop
 * Das Recht Software zu installieren
-* Grundlegende IT-Kentnisse
+* Grundlegende IT-Kenntnisse
 
 # Realbetrieb
 * PC, ideal ein Server oder auch ein PC mit automatischem Start/stop
