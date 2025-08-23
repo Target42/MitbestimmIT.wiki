@@ -12,4 +12,6 @@ Diese Software soll bei den Betriebsratswahlen in Deutschladn unterstützen.
 * Digitale Nutzung des Wählerverzeichnises bei der Wahl
 * Hilfe bei der Wahlzettelauszählung
 
-1. [Vorraussetzungen](https://github.com/Target42/MitbestimmIT/wiki/Vorraussetzungen)
+## Installation und Betrieb
+[Vorraussetzungen](https://github.com/Target42/MitbestimmIT/wiki/Vorraussetzungen)
+[installation](https://github.com/Target42/MitbestimmIT/wiki/Installation)
