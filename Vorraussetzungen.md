@@ -1,4 +1,4 @@
-# Vorbedingungen
+# Voraussetzungen
 
 * Windows-PC
 * Liste des Wahlvorstandes
@@ -18,6 +18,7 @@ Sofern möglich sollte Zugang zu einem Mailserver bestehen, damit es möglich is
 * Grundlegende IT-Kenntnisse
 
 # Realbetrieb
+
 * PC, ideal ein Server oder auch ein PC mit automatischem Start/Stop
 * Echte Personendaten
 * Das Recht, auf den Rechnern der Wahlhelfer, Software zu installieren
