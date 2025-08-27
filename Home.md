@@ -1,15 +1,15 @@
 # MitbestimmtIT
 
-Diese Software soll bei den Betriebsratswahlen in Deutschladn unterstützen.
+Diese Software soll bei den Betriebsratswahlen in Deutschland unterstützen.
 
 * Planung der Terminstrecken
 * Berechnung von Freistellungen und Sitzen, Geschlecht in der Minderheit.
-* Verwaltung des Wählerverzeichnises
+* Verwaltung des Wählerverzeichnisses
 * Unterstützung bei der Briefwahl
 * Verwaltung der Kandidatenlisten
 * Verwaltung der Wahlhelfer
-* Verwaltung der Wahlbrüos
-* Digitale Nutzung des Wählerverzeichnises bei der Wahl
+* Verwaltung der Wahlbüros
+* Digitale Nutzung des Wählerverzeichnisses bei der Wahl
 * Hilfe bei der Wahlzettelauszählung
 
 ## Installation und Betrieb
