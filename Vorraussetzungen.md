@@ -7,7 +7,7 @@
 
 Die letzten beiden Listen können zu Testzwecken von [hier](https://github.com/Target42/MitbestimmIT/tree/main/testdaten) genutzt werden.
 
-## Mailserver
+# Mailserver
 
 Sofern möglich sollte Zugang zu einem Mailserver bestehen, damit es möglich ist E-Mails zu versenden. Dazu wird Zugang zum SMTP benötigt. Im Rahmen des Setups werden die Informationen abgefragt.
 
