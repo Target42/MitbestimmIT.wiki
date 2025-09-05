@@ -6,4 +6,6 @@ Das Passwort des FireBIRD sollte auf gar keinen Fall ****masterkey**** sein. Die
 
 # Setup des MitbestimmIT-Servers
 
-Das Toll installiert den eigentlichen Server, der die Logik für die Wahl enthält. In einzelnen Seiten werden spezielle Details von Nutzer abgefragt.
+Das Tool installiert den eigentlichen Server, der die Logik für die Wahl enthält. In einzelnen Seiten werden spezielle Details von Nutzer abgefragt.
+
+1. [Setup Start](https://github.com/Target42/MitbestimmIT/wiki/Setup-Start)
