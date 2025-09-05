@@ -8,4 +8,13 @@ Das Passwort des FireBIRD sollte auf gar keinen Fall ****masterkey**** sein. Die
 
 Das Tool installiert den eigentlichen Server, der die Logik für die Wahl enthält. In einzelnen Seiten werden spezielle Details von Nutzer abgefragt.
 
-1. [Setup Start](https://github.com/Target42/MitbestimmIT/wiki/Setup-Start)
+## Setup
+1. [Start](https://github.com/Target42/MitbestimmIT/wiki/Setup-Start)
+2. [Vorraussetzungen](https://github.com/Target42/MitbestimmIT/wiki/Setup-Vorraussetzungen)
+3. [Grundlagen](https://github.com/Target42/MitbestimmIT/wiki/Setup-Grundlagen)
+4. [Port-Check](https://github.com/Target42/MitbestimmIT/wiki/Setup-Port%E2%80%90Check)
+5. [Administrator](https://github.com/Target42/MitbestimmIT/wiki/Setup-Administrator)
+6. [Datenbank](https://github.com/Target42/MitbestimmIT/wiki/Setup-Datenbank)
+7. [Zertifikate](https://github.com/Target42/MitbestimmIT/wiki/Setup-Zertifkate)
+8. [Mailserver](https://github.com/Target42/MitbestimmIT/wiki/Setup-Mailserver)
+9. [Server](https://github.com/Target42/MitbestimmIT/wiki/Setup-Server)
