@@ -15,7 +15,7 @@ Sie sind hier, da nicht aus jeder Firma Internet Zugang möglich ist.</p>
 
 
 - **Administrator**
-  Jemand der die Administratorrechte für den Server bekommt. Üblicherweise wird der Vorsitzende des Wahlvorstandes diese Aufgabe übernehmen.
+  Der Administrator kann auf dem Server neue Wahlen anlegen und das Passwort des Vorsitzenden des Wahlvorstandes zurück setzen.
 
 - **Liste des Wahlvorstandes**
 
@@ -29,14 +29,14 @@ Sie sind hier, da nicht aus jeder Firma Internet Zugang möglich ist.</p>
   Personen, deren Geschlecht nicht männlich oder weiblich ist, müssen gefragt werden, zu welchem Geschlecht sie zugeordnet werden möchten.  Dies ist erforderlich, da die Bestimmung des Geschlechtes in der Minderheit im Gesetz nur auf 2 Geschlechter ausgelegt ist.
 
 - **Liste der Mitarbeiter**
-  Diese Liste ist für das Aufsetzen des Servers nicht nötig.
+   Diese Liste ist für das Aufsetzen des Servers nicht nötig.
 
 
 ### Nach dem Start
 
-Kann der Administrator eine oder mehrere neuen Wahlen anlegen. Dabei kann er reale Wahlen als auch Wahlsimulationen anlegen.<br>
+Kann der Administrator eine oder mehrere neuen Wahlen anlegen. Es kann zu jeder Wahl auch eine Simulation angelegt werden. Dort hat der Wahlvostand und die Wahlhelfer die Möglichkeit sich in dem Umgang mit der Software zu üben.
 
-Ist die Wahl angelegt, werden die Mitglieder des Wahlvorstandes eingeladen.
+Zur Anlage der Wahl werden bereits zu mindestens die Personalnummer, der Name und Vorname des Wahlvostandvorsitzenden benötigt. Ob der Vorsitzende nach der Anlage der Wahl im ersten Schritt nur den Wahlvorstand hinzufügt oder gleich die erste Liste der Wähler, ist dabei unbedeutend. 
 
 Die Mitglieder des Wahlvorstandes melden sich mit ihrer Personalnummer und ihrem temporären Passwort, auch die Personalnummer, und ändern ihr Passwort umgehend.
 
