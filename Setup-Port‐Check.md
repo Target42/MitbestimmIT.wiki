@@ -1,4 +1,5 @@
-<img width="756" height="530" alt="image" src="https://github.com/user-attachments/assets/870fb7a9-caba-4186-9b46-618f2c168ac1" />
+<img width="756" height="530" alt="image" src="https://github.com/user-attachments/assets/e82d781f-059c-4d2f-ae0b-987a772b37d5" />
+
 
 <p>
 **Für diesen Schritt wird ein gewisses Grundwissen über Netzwerke benötigt**
