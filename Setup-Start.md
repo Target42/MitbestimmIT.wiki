@@ -5,3 +5,5 @@ Hier wird lediglich die Lizenz angezeigt unter der die Software nutzbar ist.
 <p><b>
 Der Einsatz der Software erfolgt auf eigene Gefahr! Es wird empfohlen, sie vorher ausgiebig zu testen.
 </b></p>
+
+[Wieter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Vorraussetzungen)
