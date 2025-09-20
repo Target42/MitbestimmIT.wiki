@@ -8,3 +8,5 @@ Für die Datenübertragung per HTTPS werden Zertifikate benötigt. In diesem Fal
 <p>
 Mit dem Test-Button kann geprüft werden, ob die Erzeugung erfolgreich war.
 </p>
+
+[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Datenbank)  [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Mailserver)
