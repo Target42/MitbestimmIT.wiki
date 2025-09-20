@@ -41,5 +41,5 @@ Zur Anlage der Wahl werden bereits zu mindestens die Personalnummer, der Name un
 
 Die Mitglieder des Wahlvorstandes melden sich mit ihrer Personalnummer und ihrem temporären Passwort, auch die Personalnummer, und ändern ihr Passwort umgehend.
 
-[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Start)
+[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Start)  [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Grundlagen)
 
