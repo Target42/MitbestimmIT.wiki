@@ -13,3 +13,5 @@ Zur verstärkten Sicherheit kann ein TOTP (Timebased One Time Password) aktivier
 <p>
 Für das TOTP muss die Systemzeit sehr genau sein. Mann kann den groben Zeitversatz prüfen. gegen den Authentificator. Die Software versucht die aktuelle Zeit von de.pool.ntp.org zu holen.
 </p>
+
+[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Port%E2%80%90Check) [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Datenbank)
