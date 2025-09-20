@@ -12,4 +12,6 @@ Ist der Server <i>localhost</i>, dann prüft das Setup den Pfad und legt ihn not
 <p>
 Mit dem Button "Erstellen" wird dann die DB erzeugt, initialisiert und das Admin-Kennwort eingetragen.
 </p>
-[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Administrator) [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Zertifkate)
+
+[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Administrator)
+[Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Zertifkate)
