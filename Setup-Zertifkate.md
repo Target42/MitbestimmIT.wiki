@@ -1,4 +1,4 @@
-<img width="756" height="530" alt="image" src="https://github.com/user-attachments/assets/035ab119-d355-4396-abdc-3eea00d31151" />
+<img width="142" height="18" alt="image" src="https://github.com/user-attachments/assets/556fbd7a-0052-4548-bf49-be2f8dfff151" />
 
 <p>
 Für die Datenübertragung per HTTPS werden Zertifikate benötigt. In diesem Fall kann man die selbst Erzeugen. Allerding ist der private Schlüssel mit einem Kennwort verstehen. 
