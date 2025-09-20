@@ -12,3 +12,5 @@ Es werden die für die Kommunikation nötigen Ports geprüft
 | https | Wie http, nur ist da die Nachricht noch mal verschlüsselt|
 | Clientdownload | Dient ausschließlich dazu die Client-SW herunterzuladen |
 </p>
+
+[Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Grundlagen) [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Administrator)
