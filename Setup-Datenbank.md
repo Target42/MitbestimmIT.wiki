@@ -1,4 +1,6 @@
-<img width="756" height="530" alt="image" src="https://github.com/user-attachments/assets/9baae527-a1db-404f-a772-92396bd42197" />
+
+<img width="756" height="530" alt="image" src="https://github.com/user-attachments/assets/3fcb6463-4086-4e6f-a072-c1dd32d4d182" />
+
 <p>
 <b>
 Das hier gezeigte Passwort <i>masterkey<i> darf niemals genutzt werden. Es ist das Standardkennwort und jeder der den Server der Datenbank erraten kann, hat damit dann vollen Zugiff
