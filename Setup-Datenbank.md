@@ -5,8 +5,7 @@
 Das Passwort <i>masterkey<i> für den sysdba darf niemals genutzt werden, es ist das Standardkennwort und jeder der den Server der Datenbank erraten kann, hat damit dann vollen Zugriff. 
 </b>
 
-Für Verwirrung sorgt gerne der Pfad zu der Datenbank. Er bezieht sich auf den DB-Server und wo dort die DB liegt. Es sollten also die entsprechenden Verzeichnisse auch existieren.<br>
-Alternativ gibt man hier keinen Pfad an, sondern nur den Namen der Datenbank. Dann wird die Datei, entsprechend der Konfiguration des Datenbankservers, abgelegt.
+Für Verwirrung sorgt gerne, wenn ein Pfad zu der Pfad zu der Datenbank, angegeben wurde. Er bezieht sich auf den DB-Server und wo dort die DB liegt. Es sollten also die entsprechenden Verzeichnisse auch existieren.<br>
 Ist der Server <i>localhost</i>, dann prüft das Setup den Pfad und legt ihn notfalls an.
 </p>
 <p>
