@@ -2,7 +2,7 @@
 <p>
 In diesem Schritt werden alle nötigen Dateien ausgepackt.
 
-im Log-Fenster werden die entsprechenden Arbeitsschritte dokumentiert.
+Im Log-Fenster werden die entsprechenden Arbeitsschritte dokumentiert.
 </p>
 
 [Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Vorraussetzungen)  [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Port%E2%80%90Check)
