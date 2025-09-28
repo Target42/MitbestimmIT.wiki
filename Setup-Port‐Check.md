@@ -4,13 +4,13 @@
 <p>
 **Für diesen Schritt wird ein gewisses Grundwissen über Netzwerke benötigt**
 
-Es werden die für die Kommunikation nötigen Ports geprüft
+Es werden die für die Kommunikation nötigen Ports geprüft.
 | Typ | Beschreibung |
 | --- | --- |
 | ds | Dies ist das bevorzugte Protokoll für die Kommunikation. Es ist eine binäre, komprimierte und verschlüsselte Übertragung von Daten. |
 | http | Es ist eine unverschlüsselte Datenübertragung, die nur als Notfall vorgesehen ist. Die Daten werden werden in der HTTP-Nachricht vom Server ebenfalls verschlüsselt und komprimiert.|
-| https | Wie http, nur ist da die Nachricht noch mal verschlüsselt|
-| Clientdownload | Dient ausschließlich dazu die Client-SW herunterzuladen |
+| https | Wie http, nur ist diese Nachricht noch mal verschlüsselt|
+| Clientdownload | Dient ausschließlich dazu, die Client-SW herunterzuladen |
 </p>
 
 [Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Grundlagen) [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Administrator)
