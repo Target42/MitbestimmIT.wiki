@@ -2,7 +2,7 @@
 
 Die grundlegende Datenhaltung erfolgt in einer FireBIRD-DB. Das Datenbankmanagement-System (gemeinhin auch als Datenbank bezeichnet) muss vorher auf dem Server installiert werden. Die Voreinstellungen des Setup's sind in der Regel gut gewählt.
 
-Das Passwort des FireBIRD sollte auf gar keinen Fall ****masterkey**** sein. Dies ist das allseits bekannte Passwort und stellt damit eine Sicherheitslücke epischen Ausmaßes dar.
+Das Passwort des FireBIRD sollte auf gar keinen Fall **MASTERKEY** sein. Dies ist das allseits bekannte Passwort und stellt damit eine Sicherheitslücke epischen Ausmaßes dar.
 
 # Setup des MitbestimmIT-Servers
 
