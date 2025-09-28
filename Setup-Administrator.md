@@ -8,10 +8,10 @@ Der Administrator hat zwei wesentliche Aufgaben:
 - Zurücksetzen des Passwortes des Vorsitzenden des Wahlvorstandes
 </p>
 <p>
-Zur verstärkten Sicherheit kann ein TOTP (Timebased One Time Password) aktiviert werden. Dazu muss dann mit einem Authentificator (z.B. google, Microsoft, o.ä) der QR-Code gescannt werden. Dann werden die Aktionen des Administrators nur ausgeführt, wenn der richtige Code eingeben wird. 
+Zur verstärkten Sicherheit kann ein TOTP (Timebased One Time Password) aktiviert werden. Dazu muss mit einem Authentificator (z.B. google, Microsoft, o.ä) der QR-Code gescannt werden. Dann werden die Aktionen des Administrators nur ausgeführt, wenn der richtige Code eingeben wird. 
 </p>
 <p>
-Für das TOTP muss die Systemzeit sehr genau sein. Mann kann den groben Zeitversatz prüfen. gegen den Authentificator. Die Software versucht die aktuelle Zeit von de.pool.ntp.org zu holen.
+Für das TOTP muss die Systemzeit sehr genau sein. Mann kann den groben Zeit Versatz gegen den Authentificator prüfen. Die Software versucht die aktuelle Zeit von de.pool.ntp.org zu holen.
 </p>
 
 [Zurück](https://github.com/Target42/MitbestimmIT/wiki/Setup-Port%E2%80%90Check) [Weiter](https://github.com/Target42/MitbestimmIT/wiki/Setup-Datenbank)
