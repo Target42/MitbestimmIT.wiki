@@ -2,10 +2,10 @@
 
 <p>
 <b>
-Das Passwort <i>masterkey<i> für den sysdba darf niemals genutzt werden, es ist das Standardkennwort und jeder der den Server der Datenbank erraten kann, hat damit dann vollen Zugriff. 
-</b>
+Das Passwort <i>masterkey<i> für den sysdba darf niemals genutzt werden. Es ist das Standardkennwort und jeder der den Server der Datenbank erraten kann, hat damit den vollen Zugriff.
+<b/>
 
-Für Verwirrung sorgt gerne, wenn ein Pfad zu der Pfad zu der Datenbank, angegeben wurde. Er bezieht sich auf den DB-Server und wo dort die DB liegt. Es sollten also die entsprechenden Verzeichnisse auch existieren.<br>
+Für Verwirrung sorgt gerne, wenn ein Pfad zu der Datenbank angegeben wurde. Er bezieht sich auf den DB-Server und den Ort, wo dort die DB liegt. Es sollten also die entsprechenden Verzeichnisse auch existieren.<br>
 Ist der Server <i>localhost</i>, dann prüft das Setup den Pfad und legt ihn notfalls an.
 </p>
 <p>
