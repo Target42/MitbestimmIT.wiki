@@ -15,4 +15,3 @@ Diese Software soll bei den Betriebsratswahlen in Deutschland unterstützen.
 # Installation und Betrieb
 * [Vorraussetzungen](https://github.com/Target42/MitbestimmIT/wiki/Vorraussetzungen)  
 * [Installation](https://github.com/Target42/MitbestimmIT/wiki/Installation)
-* [Server-Admin](https://github.com/Target42/MitbestimmIT/wiki/Server%E2%80%90Admin)
