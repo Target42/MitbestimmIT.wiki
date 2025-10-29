@@ -5,3 +5,6 @@
 Bei allen Personen des Wahlvorstandes und der Walhelfer ist diese Tool zu installieren. 
 
 Je nach der zugewiesenen Rolle des Anwenders erlaubt das Tool einige Aktionen oder auch nicht. So kann ein Wahlhelfer keine Wahlplanen oder Mitgliederlisten aktualisieren. 
+
+- Programm
+    - [Verbinden](https://github.com/Target42/MitbestimmIT/wiki/Login)
