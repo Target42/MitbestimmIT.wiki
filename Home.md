@@ -16,3 +16,4 @@ Diese Software soll bei den Betriebsratswahlen in Deutschland unterstützen.
 * [Vorraussetzungen](https://github.com/Target42/MitbestimmIT/wiki/Vorraussetzungen)  
 * [Installation](https://github.com/Target42/MitbestimmIT/wiki/Installation)
 * [Einrichten einer Wahl](https://github.com/Target42/MitbestimmIT/wiki/Einrichtung-einer-Wahl)
+* [MitbestimmIT-Tool](https://github.com/Target42/MitbestimmIT/wiki/Das-MitbestimmIT%E2%80%90Tool)
