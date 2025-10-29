@@ -8,3 +8,6 @@ Je nach der zugewiesenen Rolle des Anwenders erlaubt das Tool einige Aktionen od
 
 - Programm
     - [Verbinden](https://github.com/Target42/MitbestimmIT/wiki/Login)
+- Vorbereitung
+    - [Wahlplanung](https://github.com/Target42/MitbestimmIT/wiki/Wahlplanung)
+    - [Wählerliste aktualisieren](https://github.com/Target42/MitbestimmIT/wiki/W%C3%A4hlerverzeichnis-aktualisieren)
